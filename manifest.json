@@ -1,0 +1,11 @@
+{
+  "id": "task-toggle",
+  "name": "Task Toggle",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Click on task dash or text to toggle @done(YYYY-MM-DD) timestamp. Grey out completed tasks.",
+  "author": "OpenClaw",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}

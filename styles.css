@@ -1,0 +1,9 @@
+/* Grey out completed tasks */
+.view-line.taskpaper-done {
+  opacity: 0.45;
+  color: var(--text-muted);
+}
+
+.view-line.taskpaper-done:hover {
+  opacity: 0.7;
+}

@@ -1,0 +1,23 @@
+{
+  "name": "obsidian-task-toggle",
+  "version": "1.0.0",
+  "description": "Click to toggle @done timestamp on TaskPaper tasks",
+  "main": "main.js",
+  "scripts": {
+    "dev": "esbuild src/main.ts --bundle --external:obsidian --external:@codemirror/view --external:@codemirror/state --format=cjs --outfile=main.js --watch",
+    "build": "esbuild src/main.ts --bundle --external:obsidian --external:@codemirror/view --external:@codemirror/state --format=cjs --outfile=main.js"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "taskpaper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "obsidian": "latest",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
